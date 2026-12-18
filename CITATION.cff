@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dashboard, please cite it as below. Associated methods are not yet published."
+title: "Spatial-AI GHG Decision Support Dashboard"
+type: software
+license: AGPL-3.0-or-later
+authors:
+  - family-names: Prajesh
+    given-names: P.J.
+date-released: 2026-12-10

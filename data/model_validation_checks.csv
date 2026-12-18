@@ -1,0 +1,4 @@
+check,result,status,threshold,check_category
+Temporal consistency (mean r),0.9000,Pass,>0.8,Temporal
+Spatial coherence index,1.0000,Pass,>0.7,Spatial
+Mass balance sanity check,266.7000,Pass,50-500 kg/ha/yr,Physical

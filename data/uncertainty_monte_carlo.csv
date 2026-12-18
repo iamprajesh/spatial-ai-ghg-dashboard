@@ -1,0 +1,11 @@
+metric,value,unit
+Mean emission,263.6000,kg CO2e/ha/yr
+Std deviation,14.9000,kg CO2e/ha/yr
+Mean CV %,5.7000,%
+Median CV %,5.7000,%
+CI 95% lower,234.3000,kg CO2e/ha/yr
+CI 95% upper,292.8000,kg CO2e/ha/yr
+P5 (5th percentile),241.3000,kg CO2e/ha/yr
+P95 (95th percentile),285.9000,kg CO2e/ha/yr
+Min,229.5000,kg CO2e/ha/yr
+Max,297.7000,kg CO2e/ha/yr

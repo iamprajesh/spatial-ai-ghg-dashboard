@@ -1,0 +1,6 @@
+feature,random_forest_importance,shap_mean_abs_value,category,total_importance,importance_rank,contribution_pct
+Soil Moisture,0.5660,13.5610,Climate,14.1270,1.0000,55.1799
+Precipitation,0.2480,4.5360,Climate,4.7840,2.0000,18.4570
+Temperature,0.1030,2.7110,Climate,2.8140,3.0000,11.0311
+NDVI,0.0550,1.9340,Management,1.9890,4.0000,7.8695
+Livestock Density,0.0280,1.8340,Management,1.8620,5.0000,7.4626

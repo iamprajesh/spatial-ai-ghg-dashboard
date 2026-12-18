@@ -1,0 +1,8 @@
+metric,value
+Pearson R,0.75
+R²,0.56
+MAE (%),14%
+MBE (%),8%
+Std Dev (%),5%
+Coverage Ratio,0.71
+Status,Good

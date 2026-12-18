@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14233F"/><stop offset="1" stop-color="#070D18"/></linearGradient>
+    <radialGradient id="globe" cx="34%" cy="28%" r="85%"><stop offset="0" stop-color="#245089"/><stop offset=".55" stop-color="#0F2442"/><stop offset="1" stop-color="#08121F"/></radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#22D3A6"/></linearGradient>
+    <radialGradient id="hotR"><stop offset="0" stop-color="#F2605C" stop-opacity=".95"/><stop offset="1" stop-color="#F2605C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hotA"><stop offset="0" stop-color="#F5B83D" stop-opacity=".9"/><stop offset="1" stop-color="#F5B83D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hotG"><stop offset="0" stop-color="#34D399" stop-opacity=".85"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22D3A6" stop-opacity=".35"/><stop offset="1" stop-color="#22D3A6" stop-opacity="0"/></radialGradient>
+    <clipPath id="gc"><circle cx="256" cy="262" r="138"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="3" y="3" width="506" height="506" rx="110" fill="none" stroke="#22D3A6" stroke-opacity=".28" stroke-width="3"/>
+  <circle cx="256" cy="262" r="210" fill="url(#glow)"/>
+  <!-- orbit (back half) -->
+  <g transform="rotate(-28 256 262)"><ellipse cx="256" cy="262" rx="206" ry="62" fill="none" stroke="url(#ring)" stroke-width="7" stroke-opacity=".55"/></g>
+  <!-- globe -->
+  <circle cx="256" cy="262" r="138" fill="url(#globe)"/>
+  <g clip-path="url(#gc)" fill="none" stroke="#7FE9D0" stroke-opacity=".26" stroke-width="2.5">
+    <path d="M110 190 Q256 214 402 190"/><path d="M104 262 Q256 290 408 262"/><path d="M112 334 Q256 360 400 334"/>
+    <ellipse cx="256" cy="262" rx="62" ry="138"/><ellipse cx="256" cy="262" rx="112" ry="138"/><path d="M256 124V400"/>
+    <circle cx="322" cy="228" r="46" fill="url(#hotR)" stroke="none"/>
+    <circle cx="206" cy="300" r="40" fill="url(#hotA)" stroke="none"/>
+    <circle cx="292" cy="318" r="30" fill="url(#hotR)" stroke="none"/>
+    <circle cx="214" cy="212" r="30" fill="url(#hotG)" stroke="none"/>
+    <circle cx="322" cy="228" r="7" fill="#fff" fill-opacity=".9" stroke="none"/>
+  </g>
+  <circle cx="256" cy="262" r="138" fill="none" stroke="#9BE7D6" stroke-opacity=".5" stroke-width="3"/>
+  <!-- orbit (front half) + satellite -->
+  <g transform="rotate(-28 256 262)">
+    <path d="M50 262 A206 62 0 0 0 462 262" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round"/>
+    <g transform="translate(418 306)">
+      <rect x="-44" y="-9" width="26" height="18" rx="3" fill="#5B8DEF"/><rect x="18" y="-9" width="26" height="18" rx="3" fill="#5B8DEF"/>
+      <rect x="-15" y="-13" width="30" height="26" rx="6" fill="#E6EDF7"/><circle cx="0" cy="0" r="6" fill="#22D3A6"/>
+    </g>
+  </g>
+</svg>
